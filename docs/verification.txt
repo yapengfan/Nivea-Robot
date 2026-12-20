@@ -1,0 +1,28 @@
+Gesture tests passed.
+Runtime tests passed.
+Face tests passed.
+Media protocol tests passed.
+LTR553 fake bus tests passed.
+tests/cli_tests.py                   9  OK
+tests/windows_tests.py               3  OK
+tests/speech_options.py              4  OK
+tests/shared_tests.py                9  OK
+bridge/test_bridge.py               11  OK
+bridge/test_serial_link.py           6  OK
+bridge/test_media.py                 6  OK
+bridge/test_conversation.py         12  OK
+bridge/test_hearing.py              12  OK
+bridge/test_sight.py                 5  OK
+bridge/test_observations.py          7  OK
+bridge/test_pc_events.py            11  OK
+bridge/test_local_memory.py          5  OK
+bridge/test_studio.py                9  OK
+Photo + WAV + Qwen + SAPI WAV ('介绍一下你看到的物体。', '从这张图片里，我看到了杯子、餐桌。杯子在画面中间。杯子通常用来喝水、喝茶或装饮料。')
+open ICS -> calendar.today, JSON import and BLE framing OK 4
+
+done ICS -> calendar.today, JSON import and BLE framing OK 4
+
+deleted ICS -> calendar.today, JSON import and BLE framing OK 2
+
+
+5 C++ suites. Python passed 109/109, skipped 0.
